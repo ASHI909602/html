@@ -1,0 +1,109 @@
+/* 
+h1{
+    color: red;
+}
+p{
+    color: pink;
+}
+button{
+    color:brown;
+     background-color:green ;
+}
+body{
+      /* background-color: rgb(168, 78, 50) ;  */
+    /* background-color: #ff00ff ; */
+
+/* }
+button{
+    background-color:green ;
+    ya iske badle hm upar  wala hee button me background color paste kr denge
+} */ 
+ /* for universal selecotor */
+ /* *{
+    color: aqua;
+ }
+ for heading ie id selector */
+  /* #network{
+    color:magenta ;
+ }
+  #network2{
+    color:rgb(43, 255, 0) ;
+ }
+
+
+ /* class slector */
+ /* .myclass{
+    color: rgb(24, 12, 131);
+ }  */
+   /* practice */
+   
+ /* div{
+    background-color: rgb(55, 0, 255);
+ }    */
+    /* or both are same */
+ /* #box{
+    background-color: blue;
+    color: white;
+ }   
+ .aclass{
+    color: red;
+ } */
+  /* new chapter textaline */
+  /* p{
+    text-align: right;
+  }
+  h1{
+    text-align: left;
+    text-decoration: underline;
+  }
+  a{
+    text-decoration:none ;
+  }
+  #network1{
+   font-weight: 200;
+  }
+   #network2{
+   font-weight: 400;
+  }
+    #network3{
+   font-weight: 500;
+  }
+    #network4{
+   font-weight: 900;
+  }
+  #one{
+   font-family: arial;
+  }
+  #two{
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  } */
+
+  /* for pixcle */
+    /* #one{
+   font-size: 25px;
+   /* line-height:  20px;  */
+   /* line-height: normal;
+   text-transform:none ; */
+   /* text-transform:capitalize ; */
+  /* }
+  #two{
+   font-size:10px ;
+  }
+  #three{
+font-size:  60px; ;
+  } */ 
+
+  *{
+    font-family: 'Times New Roman', Times, serif;
+  }
+    h1{
+    text-align: center;
+    text-decoration: underline;
+    text-transform: capitalize;
+  }
+  #ineer{
+    font-size: 25px;
+  }
+  /* #outer{
+    font-size: 10px;
+  }*/

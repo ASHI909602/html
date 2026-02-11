@@ -1,0 +1,93 @@
+/* div{
+    height: 100px;
+    background-color: aqua;
+    width: 100px;
+    border-width: 2px;
+    /* border-style: solid;
+    border-color:brown ;
+    upar tino ek me mila ke bhi likh skte h using border */
+    /* border: 2px solid brown; */
+/* }
+/* h1{
+    background-color: blue;
+     width: 150px;
+     /* border-width: 2px;
+    border-style: dashed;
+    border-color:brown ; */
+    /* border: 2px dashed navajowhite;
+    text-align: center;
+     } */
+/* for css21 */
+/* div{
+    height: 100px; 
+    width: 100px;
+    background-color: pink;
+    border: 2px solid brown; */
+    /* border-radius: 20%; */
+    /* for circle border-radius 50%  set krna hga */
+    /* border-radius: 50%; */
+    /* padding-left: 25px; */
+    /* margin: 50px; */
+    /* margin-bottom: 50px; */
+    /* sbko ek me mile ke likh skte h for example
+    margin: 1px 2px 3px 4px;
+} */
+ 
+
+/* for practiceset3 */
+/* 
+*{
+    padding: 0%;
+    margin: 0%;
+    color:white;
+}
+#main{
+    background-color: black;
+    height: 60px;
+}
+button{
+    background-color: orange;
+}
+input{
+    background-color: olive;
+}
+#logo{
+    color: brown;
+    font-size: 25px;
+}
+a{
+    margin-right: 200px;
+    text-decoration: none;
+} */
+/* in css21  for 1
+ div{
+    height: 100px; 
+    width: 100px;
+    margin: 25px;
+    padding: 25px; ;
+    background-color: pink;
+    border: 2px solid brown;
+    display: inline-block;
+ }
+ #one{
+    visibility: hidden;
+ } */
+  /* div{
+    height: 100px; 
+    width: 100px;
+    margin: 25px;
+    padding: 25px; ;
+    display: inline-block; */
+    /* background-color: rgba(255, 0, 0, 0.5); */
+ 
+ #box1{
+background-color: rgba(255, 0, 0, 1);
+ }
+ #box2{
+    background-color:  rgba(100, 0, 0, 0.5);
+ }
+ #box3{
+    background-color:  rgba(200, 0, 0, 0.25);
+ }
+
+ 

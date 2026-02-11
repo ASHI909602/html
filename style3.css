@@ -1,0 +1,45 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    color:white;
+}
+#main{
+    background-color: black;
+    height: 60px;
+}
+button{
+    background-color: orange;
+}
+input{
+    background-color: olive;
+}
+#logo{
+    color: brown;
+    font-size: 25px;
+}
+a{
+    margin-right: 200px;
+    text-decoration: none;
+}
+.box{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    display: inline-block;
+   
+}
+#content{
+    /* footer ko niche krne ke lye height increase kr rhe hi bus filhal iska abhi yhi kam h */
+    /* ya footer ko niche krne ke lye hm footer ke andar me butoom ko 0 kr denge  to  usse bhi ho jayega */
+    height: 600px;
+}
+footer {
+     position: fixed;
+    background: black;
+    color: white;
+    text-align: center;
+    /* bottom: 0; */
+    width: 100%;
+    padding: 10px;
+
+}
